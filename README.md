@@ -1,3 +1,13 @@
+> **⚠️ DEPRECATION NOTICE**
+>
+> **NGINX Amplify was discontinued on January 31, 2026.** See the [official announcement](https://blog.nginx.org/blog/nginx-amplify-endoflife).
+>
+> **Alternative:** [GetPageSpeed Amplify](https://amplify.getpagespeed.com/) is a drop-in replacement that works with the existing `nginx-amplify-agent`. It includes Gixy security checks (static NGINX config analysis) and has a free tier.
+>
+> Migration guide: https://www.getpagespeed.com/server-setup/nginx/nginx-amplify-alternative
+
+---
+
 - [1. Overview](#1-overview)
   - [1.1. NGINX Amplify Agent Inside Docker Container](#11-nginx-amplify-agent-inside-docker-container)
   - [1.2. Standalone Mode](#12-standalone-mode)
